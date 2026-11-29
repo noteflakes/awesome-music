@@ -23,6 +23,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 
 * [Audacity](https://github.com/audacity/audacity) - a free, cross-platform digital audio editor.
 * [Ardour](http://ardour.org/) - a cross-platform digital audio workstation emphasizing audio recording.
+* [Destiny](https://nandai.org/cinema-audio) - Native Apple Silicon 48 kHz multi-track DAW, 64-frame wavetable synth, and local speech workspace.
 * [LMMS](https://lmms.io/) - another cross-platform digital audio workstation, more oriented towards making beats.
 * [OpenUtau](https://github.com/stakira/openutau/) - A free, cross-platform singing voice synthesis framework.
 * [snd](https://sourceforge.net/projects/snd/) - Snd is a sound editor modelled loosely after Emacs.
