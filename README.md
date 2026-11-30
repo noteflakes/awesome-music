@@ -169,6 +169,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 * [Four Score and More](https://fourscoreandmore.org/) - Tailored music theory exercises based on scores.
 * [musictheory.net](https://www.musictheory.net) - Lessons and exercises
 * [OpenMusicTheory](http://openmusictheory.com/) - a growing, online "textbook" for music theory and aural skills.
+* [PitchQuiz](https://pitchquiz.com/) - Free, browser-based ear-training and sight-reading suite (pitch, notes, key signatures, intervals, chords, and scales).
 * [Theorytab](https://www.hooktheory.com/theorytab) - a database of songs with their chord functions.
 
 ## Standards
