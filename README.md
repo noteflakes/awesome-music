@@ -50,6 +50,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 * [Cecilia](https://github.com/belangeo/cecilia5) - a Pyo-based graphical environment for music and signal processing.
 * [cyanrip](https://github.com/atomnuker/cyanrip) - rips and encodes standard audio CDs with the least effort required from user. Cross platform.
 * [fre:ac](https://github.com/enzo1982/freac) - free audio converter. It supports audio CD ripping and tag editing.
+* [HypnoMix](https://github.com/drtranceypants/hypnomix) - MIT-licensed open-source mixing/mastering assistant and DAW with vocal alignment, timing/pitch tools, and Ableton Live/REAPER/Logic/GarageBand importers.
 * [Jack](https://github.com/jack-cli-cd-ripper/jack) - command-line CD ripper.
 * [K3b](https://github.com/KDE/k3b) - is a full-featured CD/DVD/Blu-ray burning and ripping application.
 * [Kima](https://github.com/Chevron7Locked/kima-hub) - a self-hosted music streaming server with ML-powered audio analysis, vibe-based discovery, and Subsonic API support.
