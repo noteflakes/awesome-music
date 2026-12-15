@@ -74,6 +74,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 * [IMSLP](http://imslp.org/) - the International Music Score Library Project is the largest collection of public domain scores and parts on the web.
 * [Lavender Blue Open-Scores](https://github.com/madrisan/open-scores) - open scores for piano encoded using lilypond.
 * [Mutopia](https://github.com/MutopiaProject/MutopiaProject) - sheet music based on editions in the public domain.
+* [PlayableNotes](https://playablenotes.com/blog/large-print-piano-music) - free piano scores by Bach, Chopin and Satie in four staff sizes for A4 and US Letter paper.
 * [wbsoft/lilymusic](https://github.com/wbsoft/lilymusic) - beautiful LilyPond scores under free licenses.
 
 ## MIDI Tools & Libraries
