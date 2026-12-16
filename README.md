@@ -23,6 +23,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 
 * [Audacity](https://github.com/audacity/audacity) - a free, cross-platform digital audio editor.
 * [Ardour](http://ardour.org/) - a cross-platform digital audio workstation emphasizing audio recording.
+* [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - free browser-based 8-track Web Audio synthesizer, drum machine, and chord sketchpad with 96 presets, 1-tap 9:16 visualizer video export, and DAW MIDI export.
 * [LMMS](https://lmms.io/) - another cross-platform digital audio workstation, more oriented towards making beats.
 * [OpenUtau](https://github.com/stakira/openutau/) - A free, cross-platform singing voice synthesis framework.
 * [snd](https://sourceforge.net/projects/snd/) - Snd is a sound editor modelled loosely after Emacs.
