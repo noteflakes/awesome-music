@@ -58,6 +58,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 * [lltag](https://github.com/bgoglin/lltag) - automatic command-line mp3/ogg/flac file tagger and renamer.
 * [matchering](https://github.com/sergree/matchering) - сontainerized web application and library for automated reference audio mastering.
 * [MusicBrainz](https://musicbrainz.org) - Open Encyclopedia for Music information and Metadata, providing a unique ID for everything
+* [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local WebAssembly pitch (±12 st, -31.77 ct 432 Hz), key, and pitch-locked BPM (0.5x–2.0x) studio with local WAV/MP3 export.
 * [Rubyripper](https://github.com/bleskodev/rubyripper) - is a secure digital audio extraction application ("cd ripper") for Unix-like operating systems.
 * [SoX](http://sox.sourceforge.net/) - a free open-source command line utility for playing, converting and manipulating audio files.
 * [split2flac](https://github.com/ftrvxmtrx/split2flac) - split flac/ape/wv/wav + cue sheet into separate tracks
