@@ -11,6 +11,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
   * [Audio Libraries](#audio-libraries)
   * [Audio Tools](#audio-tools)
   * [Free Music Scores](#free-music-scores)
+  * [Instrument Practice](#instrument-practice)
   * [MIDI Tools & Libraries](#midi-tools--libraries)
   * [Music Notation](#music-notation)
   * [Music Programming](#music-programming)
@@ -75,6 +76,10 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 * [Lavender Blue Open-Scores](https://github.com/madrisan/open-scores) - open scores for piano encoded using lilypond.
 * [Mutopia](https://github.com/MutopiaProject/MutopiaProject) - sheet music based on editions in the public domain.
 * [wbsoft/lilymusic](https://github.com/wbsoft/lilymusic) - beautiful LilyPond scores under free licenses.
+
+## Instrument Practice
+
+* [Exercio](https://github.com/SamDozer/exercio) - free, offline, open-source (MIT) guitar practice app for Android with personalized routines, dual timers, a sample-accurate metronome, tempo progression, and session history.
 
 ## MIDI Tools & Libraries
 
