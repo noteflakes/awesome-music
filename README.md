@@ -42,6 +42,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 * [PortAudio](http://www.portaudio.com/) - a free, cross-platform, open-source, audio I/O library.
 * [RustAudio](https://github.com/RustAudio) - an aggregate of free and useful Audio, DSP and music libraries written in Rust.
 * [Soundpipe](https://pbat.ch/proj/soundpipe.html) - a lightweight DSP library written in C.
+* [web-audio-yin-pitch-detector](https://github.com/zhenghuiy/web-audio-yin-pitch-detector) - Zero-dependency TypeScript Float32 YIN real-time vocal pitch detector (±1 cent) for Web Audio API with Scientific, Japanese (mid2G/hiA), and Korean octave notation.
 
 ## Audio Tools
 
