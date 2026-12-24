@@ -168,6 +168,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 * [Artusi](https://www.artusi.xyz) - Interactive music theory exercises.
 * [Four Score and More](https://fourscoreandmore.org/) - Tailored music theory exercises based on scores.
 * [musictheory.net](https://www.musictheory.net) - Lessons and exercises
+* [My Voice Range](https://myvoicerange.com/) - Free browser-local Web Audio vocal range test, 100-singer chart, and song key transposer.
 * [OpenMusicTheory](http://openmusictheory.com/) - a growing, online "textbook" for music theory and aural skills.
 * [Theorytab](https://www.hooktheory.com/theorytab) - a database of songs with their chord functions.
 
