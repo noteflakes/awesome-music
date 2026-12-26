@@ -74,6 +74,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 * [IMSLP](http://imslp.org/) - the International Music Score Library Project is the largest collection of public domain scores and parts on the web.
 * [Lavender Blue Open-Scores](https://github.com/madrisan/open-scores) - open scores for piano encoded using lilypond.
 * [Mutopia](https://github.com/MutopiaProject/MutopiaProject) - sheet music based on editions in the public domain.
+* [TrumpetRank](https://trumpetrank.com) - interactive public domain trumpet scores (Arban, Clarke, Charlier, scales) with valve fingerings and live WebAudio pitch scoring.
 * [wbsoft/lilymusic](https://github.com/wbsoft/lilymusic) - beautiful LilyPond scores under free licenses.
 
 ## MIDI Tools & Libraries
