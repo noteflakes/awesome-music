@@ -170,6 +170,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 * [musictheory.net](https://www.musictheory.net) - Lessons and exercises
 * [OpenMusicTheory](http://openmusictheory.com/) - a growing, online "textbook" for music theory and aural skills.
 * [Theorytab](https://www.hooktheory.com/theorytab) - a database of songs with their chord functions.
+* [violin-just-intonation-data](https://github.com/ccheney902-star/violin-just-intonation-data) - Reference JSON and CSV dataset comparing violin pure-fifth just intonation (G3-E5) with 12-TET.
 
 ## Standards
 
