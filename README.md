@@ -61,6 +61,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 * [Rubyripper](https://github.com/bleskodev/rubyripper) - is a secure digital audio extraction application ("cd ripper") for Unix-like operating systems.
 * [SoX](http://sox.sourceforge.net/) - a free open-source command line utility for playing, converting and manipulating audio files.
 * [split2flac](https://github.com/ftrvxmtrx/split2flac) - split flac/ape/wv/wav + cue sheet into separate tracks
+* [SunoPull Provenance & Audio Toolkit](https://github.com/cherryyan1987/sunopull-provenance-benchmark) - open 52-track Python spectral shimmer & loudness benchmark ([Zenodo DOI](https://doi.org/10.5281/zenodo.25472052)) paired with free browser vocal stem separation and audio diagnostics at [sunopull.com](https://sunopull.com/song-analyzer?utm_source=github&utm_medium=awesome_pr&utm_campaign=ciconia_awesome_music).
 * [Whipper](https://github.com/JoeLametta/whipper) - Python CD-DA ripper preferring accuracy over speed.
 * [X Audio Copy](https://github.com/giorgiofranceschi/xaudiocopy) - GTK and GNOME application for ripping CD-Audio and encoding in lossy and lossless audio formats.
 
