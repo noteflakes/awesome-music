@@ -169,6 +169,7 @@ Thanks to all [contributors](https://github.com/ciconia/awesome-music/graphs/con
 * [Four Score and More](https://fourscoreandmore.org/) - Tailored music theory exercises based on scores.
 * [musictheory.net](https://www.musictheory.net) - Lessons and exercises
 * [OpenMusicTheory](http://openmusictheory.com/) - a growing, online "textbook" for music theory and aural skills.
+* [Piano Sight-Reading & YIN Pitch Trainer](https://github.com/chengxiansheng1/piano-sightread-mic-trainer) - Zero-dependency offline Web Audio YIN pitch detector and SVG Grand Staff sight-reading trainer for acoustic pianos.
 * [Theorytab](https://www.hooktheory.com/theorytab) - a database of songs with their chord functions.
 
 ## Standards
